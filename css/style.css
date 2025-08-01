@@ -1,0 +1,250 @@
+:root {
+    --primary: #000;
+    --secondary: #cbd7ec;
+    --bg-img: url(../imgs/sadgrl/apple.gif);
+    --bg: #343b47;
+    --red: #E18E86;
+    --yellow: #EDC452;
+    --green: #CDC39C;
+    --blue: rgba(168, 193, 193);
+    --pink: #F4D9DB;
+    --a0: #343b47;
+    --gb: #D1DDFC;
+    --a1: #F1BFCC;
+    --s0: #CDC39C;
+    --s1: #F2A83B;
+    --s2: #00a8f8;
+    --s3: #dddddd;
+}
+
+body {
+  background-color: #343b47;
+  font-family: "Dogica";
+  color: #000000;
+  background-image: url(/imgs/starmix5.gif);
+  background-repeat: repeat;
+  background-attachment: fixed;
+  background-position: top left;
+  /* background-image: url('../imgs/bgsky.png');
+  background-repeat: repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; */
+  margin: 0;
+  padding: 0;
+}
+
+section {
+  background: white;
+  border: solid 1px var(--bg);
+  border-top: none;
+  padding: 12px;
+  height: calc(100% - 26px);
+  font-size: 10px;
+}
+
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: red;
+  color: white;
+  text-align: center;
+  border-top: #000000;
+}
+
+h3 {
+    font-family: "Dogica";
+    font-size: 15px;
+    line-height: 15px;
+}
+
+h4 {
+    font-family: "Dogica";
+    font-size: 12px;
+    line-height: 12px;
+    line-height: 20px;
+}
+
+.center-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: -1; /* keep it behind windows/icons */
+}
+
+.center-title h1 {
+  font-size: 4rem; /* or try 6rem for huge text */
+  color: white; /* or any other color */
+  font-family: "Maesto-Regular_demo";
+  margin: 0;
+}
+
+.center-title h3 {
+  color: var(--secondary); /* or any other color */
+  font-family: "Dogica";
+  margin: 0;
+}
+
+.icon img {
+    width: 100px;
+}
+
+.icon-container {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.icon {
+    width: 100px;
+    height: 120px;
+    text-align: center;
+    /* background: var(--bg); */
+    border: white;
+    border-radius: 24px;
+    z-index: 0;
+    position: fixed;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+.icon h3 {
+    font-size: 12px;
+    color: var(--secondary);
+    display: inline-block;
+    padding: 0px 6px;
+}
+
+#i1 {
+    left: calc(50% - 350px);
+    top: calc(50% - 40px);
+}
+
+#i2 {
+    left: calc(50% - 60px);
+    top: calc(50% - 140px);
+}
+
+#i3 {
+    left: calc(50% + 350px);
+    top: calc(50% + 50px);
+}
+
+#i4 {
+    left: calc(50% + 80px);
+    top: calc(50% + 180px);
+}
+
+.desktop-icons {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+}
+
+.icon {
+  text-align: center;
+  cursor: pointer;
+}
+
+.window {
+  position: absolute;
+  top: 100px;
+  left: 100px;
+  width: 400px;
+  background: #ffffff;
+  border: 1px solid #000;
+  border-radius: 10px;
+  display: none;
+}
+
+.window-header {
+  background: #20242c;
+  padding: 8px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  cursor: move;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+#about, #profesh {
+    width: 64%;
+    min-width: 840px;
+    max-width: 1000px;
+    height: 62vh;
+    overflow-y: hidden;
+}
+
+#creative, #guestbook {
+    width: 64%;
+    min-width: 840px;
+    max-width: 1000px;
+    height: 52vh;
+    overflow-y: hidden;
+}
+
+#aContent,
+#cContent,
+#a2Content {
+    height: 100%;
+    background-repeat: repeat;
+}
+
+#aContent {
+    /* background-image: url('imgs/bg/e01-bg-mushroom.gif'); */
+    background-image: url(/imgs/bg/e43-bg-blockcheck.gif);
+}
+
+#aContent h4 {
+    background-color: var(--a0);
+    color: var(--secondary);
+}
+
+#cContent {
+  background-image: url(/imgs/bg/e01-bg-mushroom.gif);
+}
+
+#cContent h4 {
+    background-color: rgb(95, 69, 100);
+    color: var(--primary);
+}
+
+.browser {
+    overflow: hidden;
+    border-bottom: solid 1px var(--primary);
+    padding: 4px;
+    background: var(--primary);
+}
+
+.browser h3 {
+    border: solid 1px var(--primary);
+    border-radius: 90px;
+    padding: 2px 12px;
+    background: var(--bg);
+}
+
+.hidden {
+  display: none;
+}
+
+.a-active-tab {
+    background: var(--a0);
+    color: var(--bg);
+}
+
+@font-face {
+  font-family: 'Maesto-Regular_demo';
+  src: url('C:/Users/kiabu/OneDrive/Documents/Projects/digital-garden-v0/fonts/Maesto-Regular_demo.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Dogica';
+  src: url(/fonts/TTF/dogica.ttf) format('truetype');
+  font-size: 5px;
+}
